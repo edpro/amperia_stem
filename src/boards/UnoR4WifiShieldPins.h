@@ -15,8 +15,8 @@ namespace unoR4Wifi
     constexpr uint8_t kMultimeterDataReadyPin = A2;
     constexpr uint8_t kSensorDataReadyPin     = A3;
 
-    constexpr uint8_t kServo1Pin              = 2;
-    constexpr uint8_t kServo2Pin              = 4;
+    constexpr uint8_t kServo1Pin              = 4;
+    constexpr uint8_t kServo2Pin              = 2;
 
     // Control inputs of the on-board DRV8833 DC motor driver.
     constexpr uint8_t kDcMotor1ControlPin     = 3;
