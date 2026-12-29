@@ -207,6 +207,8 @@ For controlling actuators connected to the EdPro Amperia Shield, the library pro
 
 By default, these classes use the corresponding connectors and pins on the EdPro Amperia Shield, so pins do not need to be specified for typical educational tasks.
 
+Simple GPIO devices such as a low-current active buzzer can also be controlled directly with Arduino pin functions; a dedicated Amperia class is not required. See [`18_Buzzer`](examples/18_Buzzer/18_Buzzer.ino) for its wiring limitations and example.
+
 Usage examples: [`13_DCMotorUsage`](examples/13_DCMotorUsage/13_DCMotorUsage.ino), [`14_ServoMotorUsage`](examples/14_ServoMotorUsage/14_ServoMotorUsage.ino), and [`15_StepperMotorUsage`](examples/15_StepperMotorUsage/15_StepperMotorUsage.ino).
 
 ## Examples
@@ -232,6 +234,7 @@ Examples are located in the [`examples`](examples/) directory. The recommended a
 | `15_StepperMotorUsage` | controlling a stepper motor | beginner |
 | `16_MultipleDHTValues` | several scalar quantities through `NSensors` | intermediate |
 | `17_CombinedMPU6050` | a vector and a scalar in one device through `CombinedSensor` | intermediate |
+| `18_Buzzer` | switching a low-current active buzzer with a GPIO pin | beginner |
 
 Additional material is kept outside `examples/`: [`TestingSensors`](extras/manual-tests/TestingSensors/TestingSensors.ino) is intended for manually testing different sensor configurations, while [`AllFeaturesReference`](extras/reference/AllFeaturesReference/AllFeaturesReference.ino) is an extended reference sketch. They are not part of the regular set of educational examples.
 

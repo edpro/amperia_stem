@@ -211,6 +211,8 @@ measurements.publish();
 
 За замовчуванням ці класи використовують відповідні роз'єми та піни EdPro Amperia Shield, тому для типових навчальних задач додатково задавати піни не потрібно.
 
+Прості пристрої GPIO, наприклад активний бузер із низьким споживанням, можна керувати безпосередньо функціями Arduino — окремий клас Amperia для цього не потрібен. Див. [`18_Buzzer`](examples/18_Buzzer/18_Buzzer.ino) та його обмеження щодо підключення.
+
 Приклади використання: [`13_DCMotorUsage`](examples/13_DCMotorUsage/13_DCMotorUsage.ino), [`14_ServoMotorUsage`](examples/14_ServoMotorUsage/14_ServoMotorUsage.ino) та [`15_StepperMotorUsage`](examples/15_StepperMotorUsage/15_StepperMotorUsage.ino).
 
 
@@ -237,6 +239,7 @@ measurements.publish();
 | `15_StepperMotorUsage` | керування кроковим двигуном | початковий |
 | `16_MultipleDHTValues` | кілька одновимірних величин через `NSensors` | середній |
 | `17_CombinedMPU6050` | вектор і скаляр в одному пристрої через `CombinedSensor` | середній |
+| `18_Buzzer` | керування активним бузером із низьким споживанням через GPIO | початковий |
 
 Додаткові матеріали винесені з `examples/`: [`TestingSensors`](extras/manual-tests/TestingSensors/TestingSensors.ino) призначений для ручної перевірки різних конфігурацій сенсорів, а [`AllFeaturesReference`](extras/reference/AllFeaturesReference/AllFeaturesReference.ino) — як розширений довідковий скетч. Вони не входять до звичайного набору навчальних прикладів.
 
